@@ -4,5 +4,22 @@
 *~
 tmp/
 
-# Fichiers locaux et secrets
+# Variables d'environnement (on garde seulement le modèle)
 .env
+.env.*
+!.env.example
+
+# Clés privées et certificats
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Secrets et états cloud / automatisation
+*.tfstate
+*.tfstate.*
+*.tfvars
+.vault_pass
+credentials*
