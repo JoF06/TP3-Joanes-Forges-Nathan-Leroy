@@ -22,4 +22,6 @@ id_ed25519*
 *.tfstate.*
 *.tfvars
 .vault_pass
-credentials*
+credentials.json
+credentials.yml
+.aws/credentials
